@@ -1,0 +1,14 @@
+{
+  "name": "dear-self",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dear Self — local-first personal workspace for tasks, habits, learning, goals, calendar and finance.",
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "start": "node scripts/daemon.js start",
+    "stop": "node scripts/daemon.js stop",
+    "status": "node scripts/daemon.js status",
+    "check": "node scripts/check.js"
+  }
+}
