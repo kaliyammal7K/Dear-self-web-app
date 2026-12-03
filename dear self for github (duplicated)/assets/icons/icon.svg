@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Dear Self">
+  <defs>
+    <linearGradient id="ds-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b74c7"/>
+      <stop offset="100%" stop-color="#64509a"/>
+    </linearGradient>
+    <linearGradient id="ds-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#ds-bg)"/>
+  <rect x="20" y="20" width="472" height="236" rx="96" fill="url(#ds-glow)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 144c-34-38-108-26-108 42 0 74 108 148 108 148s108-74 108-148c0-68-74-80-108-42z" fill="#ffffff" fill-opacity="0.16"/>
+    <path d="M256 206v146"/>
+    <path d="M188 346c22-14 46-18 68-14 22-4 46 0 68 14"/>
+  </g>
+  <path d="M372 114l9 22 22 9-22 9-9 22-9-22-22-9 22-9z" fill="#f6f2ff"/>
+</svg>

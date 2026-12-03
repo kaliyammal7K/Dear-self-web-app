@@ -1,0 +1,19 @@
+{
+  "name": "Dear Self",
+  "short_name": "Dear Self",
+  "description": "A calm, local-first personal workspace for tasks, habits, learning, calendar, goals, finance, period tracking, and notes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#7864b0",
+  "background_color": "#f7f6fa",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
